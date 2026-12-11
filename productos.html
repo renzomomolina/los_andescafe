@@ -5,33 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Catálogo de cinco cafés de Los Andes Café, con origen, tueste, presentación y precio.">
     <title>Productos | Los Andes Café</title>
+    <!-- Las mismas fuentes de la página de Inicio, cargadas desde Google Fonts. -->
     <!-- Bootstrap requiere Internet. Integrity comprueba el archivo y crossorigin permite verificarlo desde otro origen. -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <!-- Los estilos propios se cargan después para personalizar Bootstrap. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="css/productos.css">
+    <link rel="stylesheet" href="css/comun.css">
 </head>
 <body class="d-flex flex-column min-vh-100">
     <!-- Este enlace aparece al usar Tab y permite saltar directamente al contenido. -->
     <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-    <header class="encabezado py-3">
-        <nav class="container d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-md-between gap-3" aria-label="Navegación de productos">
-            <a class="marca" href="index.html">Los Andes Café</a>
-            <ul class="nav menu gap-1">
-                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-                <li class="nav-item"><a class="nav-link active" href="productos.html" aria-current="page">Productos</a></li>
-                <li class="nav-item"><a class="nav-link" href="#presentaciones">Presentaciones</a></li>
-            </ul>
-        </nav>
-    </header>
+    <header class="encabezado-equipo py-4 shadow-sm">
+    <nav class="container d-flex flex-column flex-lg-row align-items-start align-items-lg-center justify-content-lg-between gap-3" aria-label="Principal">
+      <a class="marca-equipo" href="index.html">Los Andes Café<span class="subtitulo-equipo d-block mt-1">Distribuidora de café de altura de origen andino</span></a>
+      <ul class="nav menu-equipo flex-wrap gap-2 list-unstyled mb-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link active" href="productos.html" aria-current="page">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
     <main id="contenido" class="flex-grow-1" tabindex="-1">
-        <section class="portada d-flex flex-column align-items-center justify-content-center text-center" aria-labelledby="titulo-principal">
+        <section class="portada container py-5" aria-labelledby="titulo-principal">
             <p class="antetitulo">Cafés peruanos</p>
             <h1 id="titulo-principal" class="mb-3">Nuestros productos</h1>
             <p class="introduccion mb-4">Conoce nuestra propuesta de cafés peruanos en grano y molidos.</p>
-            <a href="#catalogo" class="btn boton-cafe rounded-pill px-4 py-2 fw-bold">Explorar el catálogo</a>
+            <a href="#catalogo" class="btn boton-cafe">Explorar el catálogo</a>
         </section>
 
         <!-- Section agrupa el catálogo y cada article contiene un producto independiente. -->
@@ -43,7 +49,7 @@
             <!-- Bootstrap organiza la lista en una, dos o tres columnas según el ancho. -->
             <ul class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 list-unstyled mb-4 catalogo">
                 <li class="col">
-                    <article class="card producto h-100 p-3" aria-labelledby="cafe-cajamarca">
+                    <article class="card producto h-100 p-4" aria-labelledby="cafe-cajamarca">
                         <span class="badge rounded-pill etiqueta-peso position-absolute top-0 end-0 m-2">250 g</span>
                         <figure class="mb-3">
                             <img class="img-fluid w-100 rounded" src="img/cafe-cajamarca.webp"
@@ -62,7 +68,7 @@
                 </li>
 
                 <li class="col">
-                    <article class="card producto h-100 p-3" aria-labelledby="cafe-chanchamayo">
+                    <article class="card producto h-100 p-4" aria-labelledby="cafe-chanchamayo">
                         <span class="badge rounded-pill etiqueta-peso position-absolute top-0 end-0 m-2">250 g</span>
                         <figure class="mb-3">
                             <img class="img-fluid w-100 rounded" src="img/cafe-chanchamayo.webp"
@@ -81,7 +87,7 @@
                 </li>
 
                 <li class="col">
-                    <article class="card producto h-100 p-3" aria-labelledby="cafe-villa-rica">
+                    <article class="card producto h-100 p-4" aria-labelledby="cafe-villa-rica">
                         <span class="badge rounded-pill etiqueta-peso position-absolute top-0 end-0 m-2">250 g</span>
                         <figure class="mb-3">
                             <img class="img-fluid w-100 rounded" src="img/cafe-villa-rica.webp"
@@ -100,7 +106,7 @@
                 </li>
 
                 <li class="col">
-                    <article class="card producto h-100 p-3" aria-labelledby="cafe-cusco">
+                    <article class="card producto h-100 p-4" aria-labelledby="cafe-cusco">
                         <span class="badge rounded-pill etiqueta-peso position-absolute top-0 end-0 m-2">250 g</span>
                         <figure class="mb-3">
                             <img class="img-fluid w-100 rounded" src="img/cafe-cusco.webp"
@@ -119,7 +125,7 @@
                 </li>
 
                 <li class="col">
-                    <article class="card producto h-100 p-3" aria-labelledby="cafe-san-martin">
+                    <article class="card producto h-100 p-4" aria-labelledby="cafe-san-martin">
                         <span class="badge rounded-pill etiqueta-peso position-absolute top-0 end-0 m-2">250 g</span>
                         <figure class="mb-3">
                             <img class="img-fluid w-100 rounded" src="img/cafe-san-martin.webp"
@@ -147,10 +153,12 @@
         </section>
     </main>
 
-    <footer class="pie text-center p-4">
-        <p>Los Andes Café · Proyecto académico de Desarrollo Web.</p>
-        <!-- La página index.html del equipo debe estar al mismo nivel que productos.html. -->
-        <a href="index.html" class="btn boton-cafe rounded-pill px-4 py-2 fw-bold">Volver al inicio</a>
-    </footer>
+    <footer class="pie-equipo text-center py-4 mt-5">
+    <p class="mb-1">&copy; 2026 Los Andes Café. Todos los derechos reservados.</p>
+    <small class="d-block mb-3">Distribución responsable desde los Andes</small>
+    
+    <a href="index.html" class="btn boton-equipo">Volver al inicio</a>
+  </footer>
 </body>
 </html>
+

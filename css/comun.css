@@ -1,0 +1,70 @@
+/* Identidad y navegación compartidas por las cinco páginas del equipo. */
+body {
+    color: #231914;
+    background: #faf5ef;
+    font-family: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+    line-height: 1.65;
+}
+h1, h2, h3, .marca-equipo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+}
+main { flex-grow: 1; }
+html { scroll-padding-top: 1rem; }
+.encabezado-equipo {
+    color: #ffffff;
+    background: linear-gradient(135deg, #2b1810 0%, #5c3422 100%);
+    border-bottom: 4px solid #c87d32;
+}
+.marca-equipo { color: #ffffff; font-size: 1.75rem; text-decoration: none; }
+.marca-equipo:hover { color: #ffd599; }
+.subtitulo-equipo { color: #eadfd3; font-family: "Plus Jakarta Sans", Arial, sans-serif; font-size: 0.875rem; font-weight: 400; }
+.menu-equipo .nav-link {
+    color: #f5ebe0;
+    min-height: 44px;
+    padding: 0.6rem 0.75rem;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.25s ease;
+}
+.menu-equipo .nav-link:hover, .menu-equipo .nav-link:focus-visible {
+    color: #ffd599;
+    background-color: rgb(255 255 255 / 10%);
+    transform: translateY(-2px);
+}
+.menu-equipo [aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 0.25em; }
+.pie-equipo { color: #eadfd3; background: #2b1810; border-top: 3px solid #c87d32; padding-left: 1rem; padding-right: 1rem; }
+.boton-equipo {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #5c3422;
+    --bs-btn-border-color: #5c3422;
+    --bs-btn-hover-color: #2b1810;
+    --bs-btn-hover-bg: #c87d32;
+    --bs-btn-hover-border-color: #c87d32;
+    --bs-btn-active-color: #2b1810;
+    --bs-btn-active-bg: #c87d32;
+    --bs-btn-active-border-color: #c87d32;
+    --bs-btn-border-radius: 8px;
+    --bs-btn-font-weight: 600;
+    --bs-btn-padding-x: 1.25rem;
+    --bs-btn-padding-y: 0.55rem;
+    min-height: 44px;
+}
+.salto-equipo { position: absolute; top: -120px; left: 1rem; z-index: 100; padding: 0.75rem 1rem; color: #ffffff; background: #2b1810; }
+.salto-equipo:focus { top: 1rem; }
+a:focus-visible, button:focus-visible, .btn:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid #9b421b;
+    outline-offset: 4px;
+}
+.encabezado-equipo a:focus-visible, .pie-equipo a:focus-visible, .hero a:focus-visible { outline-color: #f3c58e; }
+.bloque-informativo { background: #ffffff; border: 1px solid #e6d8c8; border-radius: 14px; box-shadow: 0 4px 14px rgb(43 24 16 / 6%); }
+.pagina-informativa h2 { color: #2b1810; font-size: 1.6rem; }
+.pagina-informativa a { color: #5c3422; }
+@media (max-width: 575px) {
+    #titulo-bienvenida { font-size: 2rem; }
+    .marca-equipo { font-size: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .menu-equipo .nav-link { transition: none; }
+    .menu-equipo .nav-link:hover, .menu-equipo .nav-link:focus-visible { transform: none; }
+}

@@ -4,36 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto - Los Andes Café</title>
+    <meta name="description" content="Información de contacto de Los Andes Café y formulario de demostración del proyecto académico.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/comun.css">
 </head>
 
-<body>
+<body class="d-flex flex-column min-vh-100">
+    <a class="salto-equipo" href="#contenido">Saltar al contenido</a>
 
-    <header>
-        <h1>Los Andes Café</h1>
-        <p>Bienvenidos a nuestra sección de contacto</p>
-    </header>
-
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-        </ul>
+    <header class="encabezado-equipo py-4 shadow-sm">
+    <nav class="container d-flex flex-column flex-lg-row align-items-start align-items-lg-center justify-content-lg-between gap-3" aria-label="Principal">
+      <a class="marca-equipo" href="index.html">Los Andes Café<span class="subtitulo-equipo d-block mt-1">Distribuidora de café de altura de origen andino</span></a>
+      <ul class="nav menu-equipo flex-wrap gap-2 list-unstyled mb-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <main>
-        <section>
+    <main id="contenido" class="container my-5 flex-grow-1 pagina-informativa" tabindex="-1">
+        <h1 class="mb-4">Contacto</h1>
+        <section class="mb-4 p-4 bloque-informativo">
             <p>
                 Comunícate con nosotros para conocer
                 nuestros productos y servicios.
             </p>
         </section>
 
-        <section>
+        <section class="mb-4 p-4 bloque-informativo">
             <h2>Ubicación</h2>
             <p>Modalidad:Tienda online (sin local fisico) </p>
             <p>Ciudad de referencia: Cusco, Perú</p>
         </section>
 
-        <section>
+        <section class="mb-4 p-4 bloque-informativo">
             <h2>Redes sociales</h2>
             <p>Síguenos en nuestras redes sociales:</p>
 
@@ -61,7 +71,7 @@
             </ul>
         </section>
 
-        <section>
+        <section class="mb-4 p-4 bloque-informativo">
             <h2>WhatsApp</h2>
             <p>
                 Escríbenos por WhatsApp para realizar
@@ -80,42 +90,45 @@
             </a>
         </section>
 
-        <section>
+        <section class="mb-4 p-4 bloque-informativo">
             <h2>Formulario de contacto</h2>
-            <form onsubmit="alert('Gracias por contactarnos. Pronto respomderemos a tu mensaje.'); return false;">
+            <p>Formulario de demostración del proyecto académico. No envía mensajes.</p>
+            <form onsubmit="alert('Formulario de demostración: el mensaje no se envía.'); return false;">
                 <p>
-                    <label for="nombre">Nombre:</label>
-                    <input type="text"
+                    <label class="form-label" for="nombre">Nombre:</label>
+                    <input class="form-control" autocomplete="name" type="text"
                            id="nombre"
                            name="nombre"
                            required>
                 </p>
 
                 <p>
-                    <label for="correo">Correo electrónico:</label>
-                    <input type="email"
+                    <label class="form-label" for="correo">Correo electrónico:</label>
+                    <input class="form-control" autocomplete="email" type="email"
                            id="correo"
                            name="correo"
                            required>
                 </p>
 
                 <p>
-                    <label for="mensaje">Mensaje:</label>
-                    <textarea id="mensaje"
+                    <label class="form-label" for="mensaje">Mensaje:</label>
+                    <textarea class="form-control" id="mensaje"
                               name="mensaje"
                               rows="5"
                               required></textarea>
                 </p>
 
-                <button type="submit">Enviar</button>
+                <button class="btn boton-equipo" type="submit">Probar formulario</button>
             </form>
         </section>
     </main>
 
-    <footer>
-        <p>Los Andes Café - Proyecto de Desarrollo Web</p>
-        <p>Sección Contacto - Milton Luna Flores</p>
-    </footer>
+    <footer class="pie-equipo text-center py-4 mt-5">
+    <p class="mb-1">&copy; 2026 Los Andes Café. Todos los derechos reservados.</p>
+    <small class="d-block mb-3">Distribución responsable desde los Andes</small>
+    <small class="d-block mb-3">Sección Contacto - Milton Luna Flores</small>
+    <a href="index.html" class="btn boton-equipo">Volver al inicio</a>
+  </footer>
 
 </body>
 </html>

@@ -1,47 +1,86 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Los Andes Café | Inicio</title>
-    <meta name="description" content="El auténtico sabor de nuestra provincia.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los Andes Café | Inicio</title>
+  <meta name="description" content="Distribuidora de café de altura desde el corazón de los Andes. Conoce nuestros lotes, alianzas y promociones.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/comun.css">
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
-    <!-- Encabezado principal del sitio y navegación -->
-    <header>
-        <h1>Bienvenidos a los<br>Andes Café!</h1>
-        <nav aria-label="Principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="nosotros.html">Nosotros</a></li>
-                <li><a href="productos.html">Productos</a></li>
-                <li><a href="promociones.html">Promociones</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
 
-    <!-- Contenido principal de la página -->
-    <main>
-        <h2>El Auténtico sabor de<br>nuestra provincia.</h2>
-        
-        <p>
-            Desde nuestra central en provincia, en el corazón de los Andes, Los Andes Café conecta la riqueza de nuestras tierras con tu hogar.<br>Cosechamos y tostamos granos de altura para llevar un viaje de aromas y sabores directo a tu taza.
+
+  <header class="encabezado-equipo py-4 shadow-sm">
+    <nav class="container d-flex flex-column flex-lg-row align-items-start align-items-lg-center justify-content-lg-between gap-3" aria-label="Principal">
+      <a class="marca-equipo" href="index.html">Los Andes Café<span class="subtitulo-equipo d-block mt-1">Distribuidora de café de altura de origen andino</span></a>
+      <ul class="nav menu-equipo flex-wrap gap-2 list-unstyled mb-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main id="contenido-principal" class="container my-5" tabindex="-1">
+    <section aria-labelledby="titulo-bienvenida" class="row align-items-center g-4 mb-5 anim-entrada">
+      <div class="col-lg-7">
+        <h1 id="titulo-bienvenida" class="mb-3">El Auténtico sabor de<br>nuestra provincia.</h1>
+        <p class="lead">
+          Desde nuestra central en provincia, en el corazón de los Andes, Los Andes Café conecta la riqueza de nuestras tierras con tu hogar.
+          Cosechamos y tostamos granos de altura para llevar un viaje de aromas y sabores directo a tu taza.
         </p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="productos.html" class="btn-andes">Ver Catálogo</a>
+          <a href="contacto.html" class="btn btn-outline-dark">Solicitar Cotización</a>
+        </div>
+      </div>
 
-        <!-- Imagen con su ruta en minúsculas y descripción alt obligatoria -->
-        <img src="img/logo-andes.jpg" alt="Logo oficial de Los Andes Café con un paisaje de montañas andinas y granos de café">
+      <div class="col-lg-5 text-center">
+        <img src="img/logo-andes.webp" width="338" height="299" alt="Logo oficial de Los Andes Café con un paisaje de montañas andinas y granos de café" class="img-logo-andes">
+      </div>
+    </section>
 
-        <h2>Nuestros Destacados</h2>
-        <p>
-            Descubre nuestra variedad de cafés de altura en la sección de <strong>Productos</strong> o conoce las ofertas especiales que tenemos en <strong>Promociones</strong>.
-        </p>
-    </main>
+    <section aria-labelledby="titulo-destacados" class="mt-4">
+      <h2 id="titulo-destacados" class="mb-4">Nuestros Destacados</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <article class="tarjeta-destacado h-100">
+            <h3 class="h5 mb-2">Cafés de Altura</h3>
+            <p class="mb-3">
+              Descubre nuestra variedad de cafés de altura en la sección de <strong>Productos</strong>, seleccionados por perfil aromático y consistencia para distribución.
+            </p>
+            <a href="productos.html" class="btn-andes">Ir a Productos</a>
+          </article>
+        </div>
 
-    <!-- Pie de página -->
-    <footer>
-    <p>&copy; 2026 Los Andes Café. Todos los derechos reservados.</p>
-</footer>
+        <div class="col-md-6">
+          <article class="tarjeta-destacado h-100">
+            <h3 class="h5 mb-2">Ofertas y Lotes Especiales</h3>
+            <p class="mb-3">
+              Conoce las ofertas especiales que tenemos en <strong>Promociones</strong> para pedidos por volumen y abastecimiento continuo.
+            </p>
+            <a href="promociones.html" class="btn-andes">Ir a Promociones</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-equipo text-center py-4 mt-5">
+    <p class="mb-1">&copy; 2026 Los Andes Café. Todos los derechos reservados.</p>
+    <small class="d-block mb-3">Distribución responsable desde los Andes</small>
+    
+    
+  </footer>
 </body>
 </html>

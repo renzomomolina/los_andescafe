@@ -1,21 +1,10 @@
-/* Tipografías locales: funcionan sin depender de un servicio externo. */
-@font-face {
-    font-family: "Playfair Display";
-    src: url("../fonts/playfair-display.ttf") format("truetype");
-    font-weight: 400 900;
-    font-display: swap;
-}
-@font-face {
-    font-family: "Plus Jakarta Sans";
-    src: url("../fonts/plus-jakarta-sans.ttf") format("truetype");
-    font-weight: 200 800;
-    font-display: swap;
-}
+/* Las fuentes se cargan con el enlace de Google Fonts incluido en el HTML. */
 
 /* Las variables reúnen los colores que se repiten en la página. */
 :root {
     --cafe-oscuro: #2b1810;
     --cafe-medio: #5c3422;
+    --cafe-claro: #a66b43;
     --ambar: #c87d32;
     --crema: #faf5ef;
     --borde: #e6d8c8;
@@ -25,58 +14,68 @@
 body {
     color: var(--texto);
     background: var(--crema);
-    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-family: "Plus Jakarta Sans", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.65;
 }
 h1, h2, h3, .marca {
     font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
 }
 #titulo-principal { font-size: 2.5rem; line-height: 1.15; }
 h2 { color: var(--cafe-oscuro); font-size: 2rem; }
 h3 { color: var(--cafe-oscuro); font-size: 1.4rem; }
 a { color: var(--cafe-medio); text-underline-offset: 0.25em; }
 .destacado { color: var(--cafe-medio); }
-.marca { color: var(--crema); font-size: 1.5rem; font-weight: 700; text-decoration: none; }
-.antetitulo { color: #f3c58e; font-size: 0.875rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.marca { color: #ffffff; font-size: 1.75rem; font-weight: 700; text-decoration: none; }
+.marca-subtitulo { color: #eadfd3; font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif; font-size: 0.875rem; font-weight: 400; }
+.antetitulo { color: var(--cafe-medio); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
 .introduccion { font-size: 1.125rem; max-width: 55ch; }
 .precio { color: var(--cafe-medio); font-size: 1.2rem; font-weight: 700; }
 figcaption, .nota-academica { color: var(--texto-secundario); }
 
 /* Bootstrap resuelve columnas y espacios; estas reglas personalizan la marca. */
-.encabezado, .pie { color: var(--crema); background: var(--cafe-oscuro); }
+.encabezado {
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--cafe-oscuro) 0%, var(--cafe-medio) 100%);
+    border-bottom: 4px solid var(--ambar);
+}
+.pie { color: #eadfd3; background: var(--cafe-oscuro); border-top: 3px solid var(--ambar); }
 .menu .nav-link {
     min-height: 44px;
-    padding: 0.6rem 0.5rem;
-    border-radius: 0.4rem;
-    color: var(--crema);
+    padding: 0.6rem 0.75rem;
+    border-radius: 6px;
+    color: #f5ebe0;
+    font-weight: 500;
 }
 /* La página actual se distingue también por el subrayado, no solo por el color. */
 .menu [aria-current="page"] { font-weight: 700; text-decoration: underline; }
 .portada {
-    min-height: 350px;
-    padding: 4rem 1rem;
-    color: var(--crema);
-    background: linear-gradient(120deg, var(--cafe-oscuro), var(--cafe-medio));
+    color: var(--cafe-oscuro);
 }
 /* Variables del componente btn: conservan su comportamiento de Bootstrap. */
 .boton-cafe {
-    --bs-btn-color: var(--cafe-oscuro);
-    --bs-btn-bg: var(--ambar);
-    --bs-btn-border-color: var(--ambar);
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--cafe-medio);
+    --bs-btn-border-color: var(--cafe-medio);
     --bs-btn-hover-color: var(--cafe-oscuro);
-    --bs-btn-hover-bg: #e09a50;
-    --bs-btn-hover-border-color: #e09a50;
+    --bs-btn-hover-bg: var(--ambar);
+    --bs-btn-hover-border-color: var(--ambar);
     --bs-btn-active-color: var(--cafe-oscuro);
-    --bs-btn-active-bg: #e09a50;
-    --bs-btn-active-border-color: #e09a50;
+    --bs-btn-active-bg: var(--ambar);
+    --bs-btn-active-border-color: var(--ambar);
+    --bs-btn-border-width: 2px;
+    --bs-btn-border-radius: 8px;
+    --bs-btn-padding-y: 0.55rem;
+    --bs-btn-padding-x: 1.25rem;
+    --bs-btn-font-weight: 600;
     min-height: 44px;
 }
 .producto {
     --bs-card-color: var(--texto);
     --bs-card-bg: #ffffff;
     --bs-card-border-color: var(--borde);
-    --bs-card-border-radius: 1rem;
-    box-shadow: 0 8px 20px rgb(43 24 16 / 8%);
+    --bs-card-border-radius: 14px;
+    box-shadow: 0 4px 14px rgb(43 24 16 / 6%);
     min-width: 0;
 }
 .producto p { margin-bottom: 0.75rem; }
@@ -96,25 +95,33 @@ figcaption, .nota-academica { color: var(--texto-secundario); }
 .menu a, .boton-cafe, .enlace-producto, .marca {
     transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
 }
-.producto { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.producto { transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease; }
 .menu .nav-link:hover, .menu .nav-link:focus-visible {
-    color: #f3c58e;
-    background: var(--cafe-medio);
+    color: #ffd599;
+    background: rgb(255 255 255 / 10%);
+    transform: translateY(-2px);
 }
 .marca:hover { color: #f3c58e; }
-.boton-cafe:hover, .boton-cafe:focus-visible { transform: translateY(-3px); }
+.boton-cafe:hover, .boton-cafe:focus-visible { transform: translateY(-2px) scale(1.02); }
 .boton-cafe:active { transform: scale(0.97); }
 .enlace-producto:hover { color: var(--cafe-oscuro); }
 .producto:hover, .producto:focus-within {
     transform: translateY(-6px);
-    box-shadow: 0 14px 28px rgb(43 24 16 / 16%);
+    box-shadow: 0 12px 24px rgb(43 24 16 / 14%);
+    border-color: var(--cafe-claro);
+    background-color: #fffdfb;
 }
 /* El contorno muestra cuál es el enlace seleccionado. */
 a:focus-visible { outline: 3px solid #9b421b; outline-offset: 4px; }
-.encabezado a:focus-visible, .portada a:focus-visible, .pie a:focus-visible {
+.boton-cafe:focus-visible {
+    outline: 3px solid #9b421b;
+    outline-offset: 4px;
+    box-shadow: none;
+}
+.encabezado a:focus-visible, .pie a:focus-visible {
     outline-color: #f3c58e;
 }
-.menu .nav-link:focus-visible, .boton-cafe:focus-visible {
+.menu .nav-link:focus-visible, .pie .boton-cafe:focus-visible {
     outline: 3px solid #f3c58e;
     outline-offset: 4px;
     box-shadow: none;
@@ -168,8 +175,7 @@ h2::after { animation: dibujarLinea 0.7s ease-out; }
 }
 
 /* Posición del encabezado y acceso directo al contenido. */
-html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
-.encabezado { position: sticky; top: 0; z-index: 10; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
 .saltar-contenido {
     position: fixed;
     top: 0.5rem;
@@ -181,10 +187,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
     transform: translateY(-150%);
 }
 .saltar-contenido:focus { transform: translateY(0); }
-/* En celular el encabezado no tapa el contenido al desplazarse. */
+/* Ajusta el título a las pantallas pequeñas. */
 @media (max-width: 767px) {
-    .encabezado { position: static; }
-    html { scroll-padding-top: 1rem; }
     #titulo-principal { font-size: 2rem; }
 }
 /* Respeta la preferencia del dispositivo de reducir el movimiento. */
@@ -195,5 +199,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
         scroll-behavior: auto !important;
     }
     .producto:hover, .producto:focus-within,
-    .boton-cafe:hover, .boton-cafe:focus-visible, .boton-cafe:active { transform: none; }
+    .boton-cafe:hover, .boton-cafe:focus-visible, .boton-cafe:active,
+    .menu .nav-link:hover, .menu .nav-link:focus-visible { transform: none; }
 }
