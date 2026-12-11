@@ -1,0 +1,381 @@
+/* Paleta común del grupo, aplicada únicamente a Contacto */
+body:has(> main > section > form[onsubmit]) {
+  --cafe-oscuro: #2b1810;
+  --cafe-medio: #5c3422;
+  --cafe-claro: #a66b43;
+  --crema-fondo: #faf5ef;
+  --crema-tarjeta: #ffffff;
+  --texto-principal: #231914;
+  --texto-suave: #5a4a42;
+  --acento-andino: #c87d32;
+  --borde-suave: #e6d8c8;
+}
+
+
+/* LOS ANDES CAFÉ */
+/* Sección Contacto - Milton Luna Flores */
+
+/* Tipografías personalizadas */
+/* Paleta de colores del proyecto */
+body:has(> main > section > form[onsubmit]) {
+    --ambar: var(--acento-andino);
+    --crema: var(--crema-fondo);
+    --blanco: var(--crema-tarjeta);
+    --borde: var(--borde-suave);
+    --texto: var(--texto-principal);
+    --texto-secundario: var(--texto-suave);
+}
+/* Configuración general */
+body:has(> main > section > form[onsubmit]) * {
+    box-sizing: border-box;
+}
+html:has(> body:has(> main > section > form[onsubmit])) {
+    scroll-behavior: smooth;
+}
+body:has(> main > section > form[onsubmit]) {
+    margin: 0;
+    background-color: var(--crema);
+    color: var(--texto);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    line-height: 1.65;
+}
+body:has(> main > section > form[onsubmit]) h1,
+body:has(> main > section > form[onsubmit]) h2,
+body:has(> main > section > form[onsubmit]) h3 {
+    font-family: "Playfair Display", serif;
+}
+/* Encabezado */
+body:has(> main > section > form[onsubmit]) header {
+    background: linear-gradient(
+        135deg,
+        var(--cafe-oscuro),
+        var(--cafe-medio)
+    );
+    color: var(--crema);
+    text-align: center;
+    padding: 65px 20px;
+    animation: aparecer-abajo 700ms ease-out;
+}
+body:has(> main > section > form[onsubmit]) header h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 0;
+}
+body:has(> main > section > form[onsubmit]) header p {
+    margin: 15px 0 0;
+}
+/* Barra de navegación */
+body:has(> main > section > form[onsubmit]) nav {
+    background-color: var(--cafe-oscuro);
+    padding: 15px;
+    text-align: center;
+}
+body:has(> main > section > form[onsubmit]) nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+body:has(> main > section > form[onsubmit]) nav a.nav-link {
+    display: inline-block;
+    color: var(--crema);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 8px 20px;
+    transition: color 300ms ease,
+                transform 300ms ease;
+}
+body:has(> main > section > form[onsubmit]) nav a.nav-link:hover,
+body:has(> main > section > form[onsubmit]) nav a.nav-link:focus-visible {
+    color: #f3c58e;
+    transform: translateY(-3px);
+}
+/* Contenido principal */
+body:has(> main > section > form[onsubmit]) main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+/* Diseño de las secciones */
+body:has(> main > section > form[onsubmit]) main section {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 24px rgb(43 24 16 / 6%);
+    animation: entrada-suave 800ms ease-out backwards;
+    transition: transform 300ms ease,
+                box-shadow 300ms ease;
+}
+body:has(> main > section > form[onsubmit]) main section:hover,
+body:has(> main > section > form[onsubmit]) main section:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgb(43 24 16 / 12%);
+}
+/* Entrada progresiva */
+body:has(> main > section > form[onsubmit]) main section:nth-child(2) {
+    animation-delay: 100ms;
+}
+body:has(> main > section > form[onsubmit]) main section:nth-child(3) {
+    animation-delay: 200ms;
+}
+body:has(> main > section > form[onsubmit]) main section:nth-child(4) {
+    animation-delay: 300ms;
+}
+body:has(> main > section > form[onsubmit]) main section:nth-child(5) {
+    animation-delay: 400ms;
+}
+/* Introducción */
+body:has(> main > section > form[onsubmit]) main section:first-child {
+    text-align: center;
+    background-color: #f0e5d9;
+    font-size: 1.1rem;
+}
+/* Títulos */
+body:has(> main > section > form[onsubmit]) section h2 {
+    color: var(--cafe-oscuro);
+    font-weight: 700;
+    margin-top: 0;
+}
+body:has(> main > section > form[onsubmit]) section h2::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 3px;
+    margin-top: 10px;
+    background-color: var(--ambar);
+    animation: revelar-linea 900ms ease-out;
+}
+body:has(> main > section > form[onsubmit]) section p {
+    color: var(--texto-secundario);
+}
+/* Redes sociales */
+body:has(> main > section > form[onsubmit]) section ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
+body:has(> main > section > form[onsubmit]) section a {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: var(--color-red,var(--cafe-medio));
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 300ms ease,
+                color 300ms ease,
+                transform 300ms ease,
+                box-shadow 300ms ease;
+}
+/* Facebook */
+body:has(> main > section > form[onsubmit]) section li:nth-child(1) {
+    --color-red: #1877F2;
+}
+/* Instagram */
+body:has(> main > section > form[onsubmit]) section li:nth-child(2) {
+    --color-red: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #D300C5, #962FBF);
+}
+/* TikTok */
+body:has(> main > section > form[onsubmit]) section li:nth-child(3) {
+    --color-red: #010101;
+}
+/* WhatsApp */
+body:has(> main > section > form[onsubmit]) section:nth-child(4) {
+    --color-red: #25d366;
+}
+body:has(> main > section > form[onsubmit]) section a:hover,
+body:has(> main > section > form[onsubmit]) section a:focus-visible {
+    background: var(--ambar);
+    color: var(--cafe-oscuro);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgb(43 24 16 / 18%);
+}
+/* Botón de WhatsApp */
+body:has(> main > section > form[onsubmit]) section:nth-child(4) a:hover,
+body:has(> main > section > form[onsubmit]) section:nth-child(4) a:focus-visible {
+    animation: flotar 900ms ease-in-out 2;
+}
+/* Formulario de contacto */
+body:has(> main > section > form[onsubmit]) form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+body:has(> main > section > form[onsubmit]) form p {
+    margin: 0;
+}
+body:has(> main > section > form[onsubmit]) label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--cafe-medio);
+    font-weight: 600;
+}
+/* Campos del formulario */
+body:has(> main > section > form[onsubmit]) input,
+body:has(> main > section > form[onsubmit]) textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--cafe-claro);
+    border-radius: 8px;
+    background-color: var(--crema);
+    color: var(--texto);
+    font: inherit;
+    transition: border-color 300ms ease,
+                box-shadow 300ms ease,
+                background-color 300ms ease;
+}
+body:has(> main > section > form[onsubmit]) input:focus,
+body:has(> main > section > form[onsubmit]) textarea:focus {
+    outline: 2px solid var(--cafe-medio);
+    border-color: var(--cafe-medio);
+    background-color: var(--blanco);
+    box-shadow: 0 0 8px rgb(200 125 50 / 25%);
+}
+body:has(> main > section > form[onsubmit]) textarea {
+    resize: vertical;
+}
+/* Botón Enviar */
+body:has(> main > section > form[onsubmit]) button.btn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--cafe-medio);
+    color: var(--blanco);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 300ms ease,
+                color 300ms ease,
+                transform 300ms ease;
+}
+body:has(> main > section > form[onsubmit]) button.btn:hover,
+body:has(> main > section > form[onsubmit]) button.btn:focus-visible {
+    background-color: var(--ambar);
+    color: var(--cafe-oscuro);
+    transform: translateY(-3px);
+    animation: brillo-ambar 1.5s ease-in-out 2;
+}
+/* Accesibilidad mediante teclado */
+body:has(> main > section > form[onsubmit]) a:focus-visible,
+body:has(> main > section > form[onsubmit]) nav a.nav-link:focus-visible,
+body:has(> main > section > form[onsubmit]) button.btn:focus-visible,
+body:has(> main > section > form[onsubmit]) input.form-control:focus-visible,
+body:has(> main > section > form[onsubmit]) textarea.form-control:focus-visible,
+body:has(> main > section > form[onsubmit]) section:focus-visible {
+    outline: 3px solid #D9B99B !important;
+    outline-offset: 4px;
+    box-shadow: 0 0 0 5px #6B4632 !important;
+}
+/* Pie de página */
+body:has(> main > section > form[onsubmit]) footer {
+    background-color: var(--cafe-oscuro);
+    color: var(--crema);
+    text-align: center;
+    padding: 30px 20px;
+}
+body:has(> main > section > form[onsubmit]) footer p {
+    margin: 5px 0;
+}
+/* CINCO ANIMACIONES CSS             */
+/* Animación 1: Aparición del encabezado */
+@keyframes aparecer-abajo {
+    from {
+        opacity: 0;
+        transform: translateY(-16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Animación 2: Entrada de las secciones */
+@keyframes entrada-suave {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animación 3: Brillo del botón Enviar */
+@keyframes brillo-ambar {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgb(200 125 50 / 0%);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px rgb(200 125 50 / 25%);
+    }
+}
+
+/* Animación 4: Movimiento de WhatsApp */
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* Animación 5: Línea decorativa */
+@keyframes revelar-linea {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 64px;
+    }
+}
+
+/* Diseño adaptable a celulares */
+@media (max-width: 576px) {
+    body:has(> main > section > form[onsubmit]) header {
+        padding: 40px 15px;
+    }
+
+    body:has(> main > section > form[onsubmit]) main {
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    body:has(> main > section > form[onsubmit]) main section {
+        padding: 20px;
+    }
+
+    body:has(> main > section > form[onsubmit]) section ul {
+        flex-direction: column;
+    }
+
+    body:has(> main > section > form[onsubmit]) section a {
+        display: block;
+        text-align: center;
+    }
+
+    body:has(> main > section > form[onsubmit]) button {
+        width: 100%;
+    }
+}
+
+/* Accesibilidad: movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+    body:has(> main > section > form[onsubmit]) *,
+body:has(> main > section > form[onsubmit]) *::before,
+body:has(> main > section > form[onsubmit]) *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Conserva el color original del título sobre el encabezado oscuro. */
+body:has(> main > section > form[onsubmit]) header h1 { color: inherit; }

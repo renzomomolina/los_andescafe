@@ -1,0 +1,204 @@
+/* Las fuentes se cargan con el enlace de Google Fonts incluido en el HTML. */
+
+/* Las variables reúnen los colores que se repiten en la página. */
+:root {
+    --cafe-oscuro: #2b1810;
+    --cafe-medio: #5c3422;
+    --cafe-claro: #a66b43;
+    --ambar: #c87d32;
+    --crema: #faf5ef;
+    --borde: #e6d8c8;
+    --texto: #231914;
+    --texto-secundario: #5a4a42;
+}
+body {
+    color: var(--texto);
+    background: var(--crema);
+    font-family: "Plus Jakarta Sans", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.65;
+}
+h1, h2, h3, .marca {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+}
+#titulo-principal { font-size: 2.5rem; line-height: 1.15; }
+h2 { color: var(--cafe-oscuro); font-size: 2rem; }
+h3 { color: var(--cafe-oscuro); font-size: 1.4rem; }
+a { color: var(--cafe-medio); text-underline-offset: 0.25em; }
+.destacado { color: var(--cafe-medio); }
+.marca { color: #ffffff; font-size: 1.75rem; font-weight: 700; text-decoration: none; }
+.marca-subtitulo { color: #eadfd3; font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif; font-size: 0.875rem; font-weight: 400; }
+.antetitulo { color: var(--cafe-medio); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.introduccion { font-size: 1.125rem; max-width: 55ch; }
+.precio { color: var(--cafe-medio); font-size: 1.2rem; font-weight: 700; }
+figcaption, .nota-academica { color: var(--texto-secundario); }
+
+/* Bootstrap resuelve columnas y espacios; estas reglas personalizan la marca. */
+.encabezado {
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--cafe-oscuro) 0%, var(--cafe-medio) 100%);
+    border-bottom: 4px solid var(--ambar);
+}
+.pie { color: #eadfd3; background: var(--cafe-oscuro); border-top: 3px solid var(--ambar); }
+.menu .nav-link {
+    min-height: 44px;
+    padding: 0.6rem 0.75rem;
+    border-radius: 6px;
+    color: #f5ebe0;
+    font-weight: 500;
+}
+/* La página actual se distingue también por el subrayado, no solo por el color. */
+.menu [aria-current="page"] { font-weight: 700; text-decoration: underline; }
+.portada {
+    color: var(--cafe-oscuro);
+}
+/* Variables del componente btn: conservan su comportamiento de Bootstrap. */
+.boton-cafe {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--cafe-medio);
+    --bs-btn-border-color: var(--cafe-medio);
+    --bs-btn-hover-color: var(--cafe-oscuro);
+    --bs-btn-hover-bg: var(--ambar);
+    --bs-btn-hover-border-color: var(--ambar);
+    --bs-btn-active-color: var(--cafe-oscuro);
+    --bs-btn-active-bg: var(--ambar);
+    --bs-btn-active-border-color: var(--ambar);
+    --bs-btn-border-width: 2px;
+    --bs-btn-border-radius: 8px;
+    --bs-btn-padding-y: 0.55rem;
+    --bs-btn-padding-x: 1.25rem;
+    --bs-btn-font-weight: 600;
+    min-height: 44px;
+}
+.producto {
+    --bs-card-color: var(--texto);
+    --bs-card-bg: #ffffff;
+    --bs-card-border-color: var(--borde);
+    --bs-card-border-radius: 14px;
+    box-shadow: 0 4px 14px rgb(43 24 16 / 6%);
+    min-width: 0;
+}
+.producto p { margin-bottom: 0.75rem; }
+.producto .precio { border-top: 1px solid var(--borde); }
+.enlace-producto { min-height: 44px; }
+.etiqueta-peso {
+    padding: 0.5rem 0.7rem;
+    color: var(--crema);
+    background: var(--cafe-oscuro);
+    font-size: 0.875rem;
+    font-weight: 400;
+    z-index: 1;
+}
+.presentaciones { border-top: 1px solid var(--borde); }
+
+/* Cambios suaves al usar el mouse o seleccionar enlaces con el teclado. */
+.menu a, .boton-cafe, .enlace-producto, .marca {
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+.producto { transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease; }
+.menu .nav-link:hover, .menu .nav-link:focus-visible {
+    color: #ffd599;
+    background: rgb(255 255 255 / 10%);
+    transform: translateY(-2px);
+}
+.marca:hover { color: #f3c58e; }
+.boton-cafe:hover, .boton-cafe:focus-visible { transform: translateY(-2px) scale(1.02); }
+.boton-cafe:active { transform: scale(0.97); }
+.enlace-producto:hover { color: var(--cafe-oscuro); }
+.producto:hover, .producto:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgb(43 24 16 / 14%);
+    border-color: var(--cafe-claro);
+    background-color: #fffdfb;
+}
+/* El contorno muestra cuál es el enlace seleccionado. */
+a:focus-visible { outline: 3px solid #9b421b; outline-offset: 4px; }
+.boton-cafe:focus-visible {
+    outline: 3px solid #9b421b;
+    outline-offset: 4px;
+    box-shadow: none;
+}
+.encabezado a:focus-visible, .pie a:focus-visible {
+    outline-color: #f3c58e;
+}
+.menu .nav-link:focus-visible, .pie .boton-cafe:focus-visible {
+    outline: 3px solid #f3c58e;
+    outline-offset: 4px;
+    box-shadow: none;
+}
+h2::after {
+    content: "";
+    display: block;
+    width: 4rem;
+    height: 3px;
+    margin-top: 0.75rem;
+    margin-bottom: 1.25rem;
+    background: var(--ambar);
+    transform-origin: left;
+}
+
+/* Animación 1: entrada del título principal. */
+@keyframes entradaTitulo {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+#titulo-principal { animation: entradaTitulo 0.7s ease-out; }
+/* Animación 2: aparición del texto introductorio. */
+@keyframes aparecerTexto {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.introduccion { animation: aparecerTexto 0.8s ease-out; }
+/* Animación 3: entrada escalonada de las tarjetas del catálogo. */
+@keyframes entradaProducto {
+    from { opacity: 0; transform: translateY(25px) scale(0.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.producto { animation: entradaProducto 0.6s ease-out backwards; }
+.catalogo li:nth-child(2) .producto { animation-delay: 0.1s; }
+.catalogo li:nth-child(3) .producto { animation-delay: 0.2s; }
+.catalogo li:nth-child(4) .producto { animation-delay: 0.3s; }
+.catalogo li:nth-child(5) .producto { animation-delay: 0.4s; }
+/* Animación 4: crecimiento de la línea decorativa de los títulos. */
+@keyframes dibujarLinea {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+}
+h2::after { animation: dibujarLinea 0.7s ease-out; }
+/* Animación 5: giro de la etiqueta al interactuar con la tarjeta. */
+@keyframes moverEtiqueta {
+    0%, 100% { transform: rotate(0); }
+    50% { transform: rotate(-6deg); }
+}
+.producto:hover .etiqueta-peso, .producto:focus-within .etiqueta-peso {
+    animation: moverEtiqueta 0.5s ease-in-out;
+}
+
+/* Posición del encabezado y acceso directo al contenido. */
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+.saltar-contenido {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 20;
+    padding: 0.75rem 1rem;
+    color: var(--cafe-oscuro);
+    background: #ffffff;
+    transform: translateY(-150%);
+}
+.saltar-contenido:focus { transform: translateY(0); }
+/* Ajusta el título a las pantallas pequeñas. */
+@media (max-width: 767px) {
+    #titulo-principal { font-size: 2rem; }
+}
+/* Respeta la preferencia del dispositivo de reducir el movimiento. */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+    .producto:hover, .producto:focus-within,
+    .boton-cafe:hover, .boton-cafe:focus-visible, .boton-cafe:active,
+    .menu .nav-link:hover, .menu .nav-link:focus-visible { transform: none; }
+}
